@@ -1,0 +1,3 @@
+port: 57279
+baseline directory: logs/baseline-kRl7R6
+enriched directory: logs/enriched-Mda6L3

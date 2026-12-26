@@ -1,0 +1,9 @@
+# Tài liệu và kết quả nghiên cứu
+
+- [Logstash Encoder 8.1 — Custom Fields](https://github.com/logfellow/logstash-logback-encoder/tree/logstash-logback-encoder-8.1#custom-fields): `<customFields>` nhận một object JSON và thêm các trường global vào mỗi event; giá trị được giữ theo kiểu JSON.
+- [GlobalCustomFieldsJsonProvider 8.1](https://javadoc.io/static/net.logstash.logback/logstash-logback-encoder/8.1/logstash.logback.encoder/net/logstash/logback/composite/GlobalCustomFieldsJsonProvider.html): custom fields được ghi trực tiếp trong object event. Cần kiểm tra output vì provider có thể khởi động ngay cả khi cấu hình JSON sai.
+- [Logback configuration](https://logback.qos.ch/manual/configuration.html), [appenders](https://logback.qos.ch/manual/appenders.html), [rolling](https://logback.qos.ch/manual/appenders-rolling.html): mỗi appender có encoder riêng; chính sách xoay vẫn độc lập với metadata.
+- [Spring Boot 3.5 logging](https://docs.spring.io/spring-boot/3.5/reference/features/logging.html), [profiles](https://docs.spring.io/spring-boot/3.5/reference/features/profiles.html): profile thay đổi mức severity; customFields trong XML này là tĩnh, không tự phản ánh profile.
+- [SLF4J manual](https://www.slf4j.org/manual.html): MDC và structured arguments có thể cung cấp ngữ cảnh biến thiên. [Encoder issue về trùng key](https://github.com/logfellow/logstash-logback-encoder/issues/721) mô tả nguy cơ JSON có key lặp khi các nguồn cùng tên.
+
+Nguồn SS16 bài 03 dùng Java 21, Spring Boot 3.5.16, Logback classic/core 1.5.34, SLF4J 2.0.18, LogstashEncoder 8.1, Jackson databind/core 2.21.4 và annotations 2.21; build và chạy thực tế thành công. Không thay đổi phiên bản. MDC/marker/structured arguments và context properties trong mã đã được tìm kiếm; không tìm thấy nguồn định nghĩa `app_name` hoặc `env` khác. Runtime kiểm tra duplicate key cho mọi object. Việc này chỉ xác nhận workload đã chạy; nguồn MDC tương lai vẫn cần tránh trùng tên.

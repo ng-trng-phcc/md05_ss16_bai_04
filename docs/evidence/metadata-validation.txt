@@ -1,0 +1,9 @@
+Baseline JSON: 26 valid, 0 invalid, coverage 0%
+Enriched console: 26 valid / 26 physical lines; invalid=0; blank=0; duplicate=0
+app_name present: 26; missing: 0; incorrect: 0
+env present: 26; missing: 0; incorrect: 0
+Metadata coverage: 100%
+Levels INFO=21, WARN=2, ERROR=3
+Exception events: 1; with metadata: 1
+Enriched file: 26 valid; metadata coverage 100%
+Console and file events match: yes

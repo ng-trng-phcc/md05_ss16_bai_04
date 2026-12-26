@@ -1,0 +1,3 @@
+<encoder class="net.logstash.logback.encoder.LogstashEncoder">
+    <!-- Missing custom fields -->
+</encoder>

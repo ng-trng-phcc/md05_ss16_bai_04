@@ -1,0 +1,25 @@
+Các lệnh đã thực hiện, không gồm nội dung tạo tệp:
+cat /etc/os-release
+git --version
+gh --version
+gh auth status
+gh api user --jq .login
+java -version
+mvn --version
+python3 --version
+jq --version
+free -h
+df -h /home/white_ember/DevOps-Lab
+ss -ltnp
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_03 status --porcelain
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_03 rev-parse HEAD
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_03 archive fd858e87b3ff09bdaaff9ad5af9a872b120c21c5 pom.xml src scripts/verify-json-logs.py
+# Sao chép snapshot, giữ baseline XML, thêm customFields vào hai encoder.
+mvn -B -ntp -o -Dmaven.repo.local=/tmp/ss16ex04-maven-cache clean package
+mvn -B -ntp -o -Dmaven.repo.local=/tmp/ss16ex04-maven-cache org.apache.maven.plugins:maven-dependency-plugin:3.8.1:tree '-Dincludes=net.logstash.logback:logstash-logback-encoder,ch.qos.logback:*,org.slf4j:slf4j-api,com.fasterxml.jackson.core:*'
+scripts/verify-metadata-logging.sh
+# Lần đầu validator báo lỗi serialize PosixPath trong báo cáo; sửa str(path), chạy lại thành công. Bổ sung bộ lọc jq riêng và chạy lại workload nhỏ.
+# Script khởi chạy baseline và enriched trên port loopback, curl 200/500/200, dừng đúng PID, kiểm cả hai appender và lọc jq.
+
+# hyprctl output create headless; Vim/Kitty đọc cấu hình và kết quả thật; grim chụp riêng cửa sổ; hyprctl output remove HEADLESS-4.
+# Kiểm tra ảnh PNG, SHA-256, liên kết README và audit nội dung.

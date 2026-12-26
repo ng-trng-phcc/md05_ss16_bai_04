@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: logging-profile-demo
+  main:
+    banner-mode: "off"
+server:
+  address: 127.0.0.1

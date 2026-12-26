@@ -1,0 +1,28 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 25069 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------< com.example:logging-profile-demo >------------------
+[INFO] Building logging-profile-demo 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.8.1:tree (default-cli) @ logging-profile-demo ---
+[INFO] com.example:logging-profile-demo:jar:1.0.0
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:3.5.16:compile
+[INFO] |  \- org.springframework.boot:spring-boot-starter:jar:3.5.16:compile
+[INFO] |     \- org.springframework.boot:spring-boot-starter-logging:jar:3.5.16:compile
+[INFO] |        \- ch.qos.logback:logback-classic:jar:1.5.34:compile
+[INFO] |           \- ch.qos.logback:logback-core:jar:1.5.34:compile
+[INFO] +- net.logstash.logback:logstash-logback-encoder:jar:8.1:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.21.4:compile
+[INFO] |     +- com.fasterxml.jackson.core:jackson-annotations:jar:2.21:compile
+[INFO] |     \- com.fasterxml.jackson.core:jackson-core:jar:2.21.4:compile
+[INFO] \- org.springframework.boot:spring-boot-starter-test:jar:3.5.16:test
+[INFO]    \- com.jayway.jsonpath:json-path:jar:2.9.0:test
+[INFO]       \- org.slf4j:slf4j-api:jar:2.0.18:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.887 s
+[INFO] Finished at: 2026-12-26T19:51:45+07:00
+[INFO] ------------------------------------------------------------------------

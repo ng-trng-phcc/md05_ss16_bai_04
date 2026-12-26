@@ -1,0 +1,3 @@
+jq app_name=order-service: 26 matching records
+jq env=production: 26 matching records
+jq app_name=order-service AND env=production AND level=ERROR: 3 matching actual records

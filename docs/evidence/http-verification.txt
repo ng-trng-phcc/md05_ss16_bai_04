@@ -1,0 +1,6 @@
+baseline INFO before HTTP 200 body: {"status":"ok"}
+baseline exception HTTP 500 body: {"status":"error","message":"Intentional logging demonstration"}
+baseline INFO after HTTP 200 body: {"status":"ok"}
+enriched INFO before HTTP 200 body: {"status":"ok"}
+enriched exception HTTP 500 body: {"status":"error","message":"Intentional logging demonstration"}
+enriched INFO after HTTP 200 body: {"status":"ok"}
