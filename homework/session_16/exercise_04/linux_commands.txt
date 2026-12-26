@@ -23,3 +23,6 @@ scripts/verify-metadata-logging.sh
 
 # hyprctl output create headless; Vim/Kitty đọc cấu hình và kết quả thật; grim chụp riêng cửa sổ; hyprctl output remove HEADLESS-4.
 # Kiểm tra ảnh PNG, SHA-256, liên kết README và audit nội dung.
+
+# Đã tạo và đẩy repository sau audit:
+gh repo create ng-trng-phcc/md05_ss16_bai_04 --public --source . --remote origin --push
